@@ -1,0 +1,13 @@
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Логи
+*.log
+
+# Node (на случай если кто-то будет ставить devtools)
+node_modules/
+package-lock.json

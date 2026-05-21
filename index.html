@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GREEN API</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <div class="logo">
+          <span class="logo-text">GREEN API</span>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="controls">
+          <div class="card">
+            <h2 class="card-title">Параметры подключения</h2>
+            <div class="field">
+              <label for="idInstance">idInstance</label>
+              <input
+                type="text"
+                id="idInstance"
+                placeholder="1101000001"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="apiTokenInstance">apiTokenInstance</label>
+              <input
+                type="text"
+                id="apiTokenInstance"
+                placeholder="d75b3a66374942c5b3c019c698abc2067e151558acbd451234"
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Методы аккаунта</h2>
+            <button class="btn btn-primary" id="btnGetSettings">
+              getSettings
+            </button>
+            <button class="btn btn-primary" id="btnGetStateInstance">
+              getStateInstance
+            </button>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Отправка сообщения</h2>
+            <div class="field">
+              <label for="phoneMessage">Номер телефона</label>
+              <input
+                type="text"
+                id="phoneMessage"
+                placeholder="77771234567"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="messageText">Текст сообщения</label>
+              <textarea
+                id="messageText"
+                rows="3"
+                placeholder="Hello World!"
+              ></textarea>
+            </div>
+            <button class="btn btn-primary" id="btnSendMessage">
+              sendMessage
+            </button>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">Отправка файла по URL</h2>
+            <div class="field">
+              <label for="phoneFile">Номер телефона</label>
+              <input
+                type="text"
+                id="phoneFile"
+                placeholder="77771234567"
+                autocomplete="off"
+              />
+            </div>
+            <div class="field">
+              <label for="fileUrl">URL файла</label>
+              <input
+                type="text"
+                id="fileUrl"
+                placeholder="https://my.site.com/img/horse.png"
+                autocomplete="off"
+              />
+            </div>
+            <button class="btn btn-primary" id="btnSendFileByUrl">
+              sendFileByUrl
+            </button>
+          </div>
+        </section>
+
+        <aside class="response-panel">
+          <div class="response-header">
+            <h2 class="card-title">Ответ:</h2>
+            <div class="response-actions">
+              <span class="status-badge" id="statusBadge">Готов</span>
+              <button class="btn-ghost" id="btnClear" title="Очистить">
+                Очистить
+              </button>
+            </div>
+          </div>
+          <textarea
+            id="responseField"
+            readonly
+            placeholder="Ответ метода появится здесь..."
+          ></textarea>
+        </aside>
+      </main>
+
+      <footer class="app-footer">
+        <span>Тестовое задание Грин апишки</span>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
